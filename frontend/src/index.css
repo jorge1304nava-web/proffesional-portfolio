@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-background: #101418; /*negro metal*/
+  --color-surface: #1B2228;   /*mas metal*/
+  --color-primary: #B6FF3B;   /*Color Lima*/
+  --color-secondary: #40D9C0;       /*azul turquesa*/
+  --color-text-main: #F2F5F3; /*marfil blanco*/
+  --color-text-muted: #98A5AD;    /*gris*/
+
+  --color-ink: #101816;
+  --color-panel: #1B2723;
+  --color-lime: #B9FF66;
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-code: "JetBrains Mono", monospace;
+}
+
+/* Global styles */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

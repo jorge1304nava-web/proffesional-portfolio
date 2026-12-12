@@ -1,0 +1,96 @@
+portfolio/
+│
+├── node_modules/
+├── public/
+├── src/
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+
+| File / Folder | Purpose |
+
+| `node_modules/` | Installed npm packages |
+| `public/` | Static files such as images and favicon |
+| `src/` | Your React application |
+| `.gitignore` | Specifies which files Git ignores |
+| `eslint.config.js` | JavaScript code analysis configuration |
+| `index.html` | Main HTML entry point |
+| `package.json` | Project dependencies and scripts |
+| `package-lock.json` | Records installed dependency versions |
+| `vite.config.js` | Vite configuration |
+
+
+src/
+├── assets/
+│   └── react.svg
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+
+| File | Responsibility |
+|---|---|
+| `main.jsx` | Starts React and renders `App` |
+| `App.jsx` | Main application component |
+| `App.css` | Styles originally associated with App |
+| `index.css` | Global CSS and Tailwind configuration |
+| `assets/` | Images, SVGs, and other imported resources |
+
+
+--------------------------TREE STRUCTURE---------------------------
+
+portfolio/
+│
+├── node_modules/
+│
+├── public/
+│   ├── favicon.svg
+│   └── images/
+│       ├── profile.jpg
+│       └── projects/
+│
+├── src/
+│   │
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Footer.jsx
+│   │   │
+│   │   ├── Hero.jsx
+│   │   ├── ProjectCard.jsx
+│   │   └── SectionCard.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Goals.jsx
+│   │   └── Contact.jsx
+│   │
+│   ├── data/
+│   │   └── projects.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+└── vite.config.js
+
+| Folder | What belongs there? |
+
+| `components/` | Reusable React components |
+| `components/layout/` | Navigation, footer, shared layout elements |
+| `pages/` | Complete website pages |
+| `data/` | Local data such as project descriptions |
+| `assets/` | Images and other resources imported into React |
+| `public/` | Static files accessible directly by URL |
+
+
